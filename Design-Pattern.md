@@ -1,0 +1,27 @@
+## MVC Pattern
+
+- Model
+   - Lotto
+      - amount of money
+      - winning number
+      - bonus number
+      - amount of ticket
+      - bundle of tickets
+   - LottoTicket
+      - 6 numbers
+   - WinningStatistics
+      - count of match
+      - winning money
+      - winning ticket(s)
+      - return rate
+   - Rank (enum class)
+      - count of match
+      - winning money
+- View
+   - InputView
+   - ResultView
+- Controller
+   - Application.kt
+- Object
+   - RandomNumberGenerator
+   - RandomTicketGenerator
